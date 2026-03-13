@@ -1,0 +1,21 @@
+# Environment Variables 
+.env
+
+# Logs
+route_log.jsonl
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Docker
+.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
